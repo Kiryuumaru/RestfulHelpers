@@ -160,7 +160,7 @@ jobs:
     name: Publish - restful_helpers (RestfulHelpersPublish)
     runs-on: ${{ fromJson(needs.PRE_SETUP.outputs.NUKE_PRE_SETUP_RESTFULHELPERSPUBLISH_RUNS_ON) }}
     permissions:
-      contents: read
+      contents: write
       packages: write
       id-token: write
     steps:
