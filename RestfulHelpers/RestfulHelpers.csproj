@@ -47,7 +47,7 @@
 
 	<ItemGroup>
 
-		<PackageReference Include="TransactionHelpers" Version="2.6.145" />
+		<PackageReference Include="TransactionHelpers" Version="2.6.146" />
 	</ItemGroup>
 
 </Project>
